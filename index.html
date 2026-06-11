@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Taymer</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="budilnik-box">
+      <h1 id="currentTime">00:00:00</h1>
+
+      <div class="input-row">
+        <input type="number" id="secondsInput" placeholder="Sekund kiriting" />
+        <button id="setBtn">Start</button>
+      </div>
+    </div>
+
+    <audio
+      id="myAudio"
+      src="./audio/audio_2026-06-11_12-26-45.ogg"
+      loop
+    ></audio>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
